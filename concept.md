@@ -30,4 +30,7 @@ swipen of liken
 ## Jobstories:
 Als ik aan het kijken ben naar films, dan wil ik graag gemakkelijk een film willen liken als ik die leuk vind, zodat ik deze later terug kan vinden als ik dat wil.
 Als ik een film swipe, dan wil ik niet meer soortgelijke films te zien krijgen, zodat ik zoveel mogelijk leuke films kan vinden.
-Als ik 
+
+## napkin quality design
+<img width="355" alt="Schermafbeelding 2022-02-13 om 20 13 09" src="https://user-images.githubusercontent.com/94458428/153770833-51d51bbd-fc9d-4939-bfac-bc2cedf4a287.png">
+

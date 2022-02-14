@@ -12,7 +12,7 @@
 - [Week 4](https://github.com/juliettegroot/projectTECH/wiki/Week-4)
 
 ## Frontend
-[Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
+- [Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
 
 ## configuration
 

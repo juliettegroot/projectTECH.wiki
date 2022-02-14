@@ -11,12 +11,15 @@
 - [Week 3](https://github.com/juliettegroot/projectTECH/wiki/Week-3)
 - [Week 4](https://github.com/juliettegroot/projectTECH/wiki/Week-4)
 
+## Frontend
+[Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
+
 ## configuration
 
 ## Server-side
 
 ## Client-side
 
-## Frontend
-[Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
-## Meta
+## Feedback
+
+## Bronnen

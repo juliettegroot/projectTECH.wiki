@@ -18,5 +18,5 @@
 ## Client-side
 
 ## Frontend
-
+[Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
 ## Meta

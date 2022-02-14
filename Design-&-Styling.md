@@ -1,7 +1,4 @@
 ## Inleiding
-
-***
-
 Op deze pagina ga ik alle versies van mijn ontwerpen laten zien en toelichten. 
 
 ## napkin quality design

@@ -1,5 +1,5 @@
 ## Inleiding
-Deze week hebben we de volgende stappen gemaakt naar onze gekozen feature. Bij elk vak hebben we een aantal opdrachten gemaakt die hiervoor gezorgd heeft.
+Deze week heb ik de volgende stappen gemaakt naar mijn gekozen feature. Bij elk vak heb ik een aantal opdrachten gemaakt die hiervoor gezorgd hebben.
 
 ## Wat heb ik gedaan
 ### Project tech

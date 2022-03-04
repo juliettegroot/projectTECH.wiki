@@ -1,7 +1,7 @@
 ## Inleiding
 Op deze pagina ga ik alle versies van mijn ontwerpen laten zien en toelichten. 
 
-## napkin quality design
+## Napkin quality design
 (Versie 1)
 Hieronder zie je twee schermen. Links zie je het scherm wat je ziet als je wil swipen door de films heen. Rechts zie je de liked pagina met di films die je geliked hebt. Dit is een heel minimaal design en ik ga deze zeker meer in detail uitwerken.
 

@@ -15,5 +15,6 @@
 ## Client-side
 
 ## Feedback
+[Feedback](https://github.com/juliettegroot/projectTECH/wiki/Feedback)
 
 ## Bronnen

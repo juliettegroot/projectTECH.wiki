@@ -1,1 +1,1 @@
-Welkom op mijn homepage van mijn wiki.
+Welkom op de homepage van mijn wiki.

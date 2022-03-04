@@ -1,1 +1,1 @@
-In deze wiki ga ik mijn proces documenteren en schrijven over mijn concept en feature.
+Welkom op mijn homepage van mijn wiki.

@@ -14,7 +14,6 @@ Deze week hadden wij online les voor dit vak. We hebben het gehad over API's en 
 ## Wat heb ik geleerd
 - Ik begrijp nu beter hoe ik changes moet pushen naar github, dus dat is fijn.
 - Ik heb een aantal stappen gemaakt in mijn feature.
-- 
 
 ## Wat kan beter
 - Ik heb het huiswerk van backend niet gemaakt voor de les, wat niet heel handig is. Ik heb het uiteindelijk wel in de les gedaan.

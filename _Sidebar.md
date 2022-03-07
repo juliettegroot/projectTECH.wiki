@@ -1,8 +1,8 @@
 ## Concept
 - [Ideas & concept](https://github.com/juliettegroot/projectTECH/wiki/concept)
 - [Job stories](https://github.com/juliettegroot/projectTECH/wiki/Job-stories)
+- [Interface](https://github.com/juliettegroot/projectTECH/wiki/Interface)
 - [Requirements](https://github.com/juliettegroot/projectTECH/wiki/Requirements)
-- [Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
 - [Design & styling](https://github.com/juliettegroot/projectTECH/wiki/Design-&-Styling)
 
 ## Frontend

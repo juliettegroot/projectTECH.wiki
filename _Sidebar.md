@@ -13,9 +13,10 @@
 
 ## Server-side
 
-## Client-side
 
 ## Feedback
 [Feedback](https://github.com/juliettegroot/projectTECH/wiki/Feedback)
 
+
 ## Bronnen
+- Bron gebruikt voor research Text editors: [Artikel](https://www.quora.com/Which-is-the-most-popular-text-editor-or-mostly-liked-by-programmers)

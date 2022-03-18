@@ -1,10 +1,10 @@
 <img width="150" alt="Schermafbeelding 2022-03-18 om 03 00 36" src="https://user-images.githubusercontent.com/94458428/158923111-b72b79c3-1471-4673-a48b-0cfaf3b4840a.png">
 
-<img width="220" alt="Schermafbeelding 2022-03-18 om 03 01 25" src="https://user-images.githubusercontent.com/94458428/158923183-f51bde48-4af2-4e2c-9bab-14fd44514d5a.png">
+<img width="200" alt="Schermafbeelding 2022-03-18 om 03 01 25" src="https://user-images.githubusercontent.com/94458428/158923183-f51bde48-4af2-4e2c-9bab-14fd44514d5a.png">
 
 <img width="150" alt="Schermafbeelding 2022-03-18 om 03 02 00" src="https://user-images.githubusercontent.com/94458428/158923237-dda3d135-aa20-4808-a419-8b54efb17432.png">
 
-<img width="150" alt="Schermafbeelding 2022-03-18 om 03 02 33" src="https://user-images.githubusercontent.com/94458428/158923296-bf92279a-4f80-4594-a81f-ca1279f73d34.png">
+<img width="140" alt="Schermafbeelding 2022-03-18 om 03 02 33" src="https://user-images.githubusercontent.com/94458428/158923296-bf92279a-4f80-4594-a81f-ca1279f73d34.png">
 
 
 

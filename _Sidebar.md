@@ -9,6 +9,7 @@
 - [Code plan](https://github.com/juliettegroot/projectTECH/wiki/Code-plan)
 
 ## configuration
+- [Text editors](https://github.com/juliettegroot/projectTECH/wiki/text-editor)
 
 ## Server-side
 
